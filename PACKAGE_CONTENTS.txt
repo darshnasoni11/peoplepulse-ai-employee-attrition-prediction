@@ -1,0 +1,10 @@
+PeoplePulse AI documentation package
+- README.md
+- .env.example
+- UPLOAD_NOTES.md
+- assets/architecture.png
+- assets/model_comparison.png
+- docs/PeoplePulse_AI_Project_Documentation.pdf
+
+The architecture image is a project architecture diagram, not a captured website screenshot.
+The package does not fabricate website screenshots. Actual UI screenshots can be added after capturing the deployed site.
